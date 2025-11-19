@@ -1,0 +1,247 @@
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  color: #ffffff;
+  line-height: 1;
+  background-color: #000000;
+}
+header {
+  display: flex;
+  height: 80px;
+  align-items: center;
+  padding: 0 50px;
+}
+
+.left, .center, .right {
+  flex: 1;
+}
+
+.left {
+  margin-top: 33px;
+  margin-left: 77px;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  gap: 418px;
+  margin-top: 49px;
+}
+
+.right {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 49px;
+  margin-right: 68px; /* кнопка справа */
+}
+nav {
+    display: flex;
+    color: rgb(255, 255, 255);
+    gap: 70px;
+}
+nav a {
+  text-decoration: none; /* убирает подчёркивание */
+  color: #ffffff;        /* цвет ссылки (синий например) */
+  font-size: 14px;
+  font-weight: 500;
+}
+.main-btn {
+  background-color: transparent;    /* прозрачный фон */
+  border: 2px solid #ffffff;       /* рамка с цветом */
+  color: #c2c8ce;                  /* цвет текста */
+  border-radius: 6%;
+  width: 74px;
+  height: 25px;               /* скругление углов */                 /* внутренние отступы */
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;                 /* плавный эффект при наведении */
+}
+
+/* При наведении */
+.main-btn:hover {
+  background: linear-gradient(180deg, rgba(21,92,204,1), rgba(31,195,231,0.84));     /* фон становится цветным */
+  color: #ffffff;
+}
+h1 {
+    margin-top: 300px;
+    margin-left: 81px;
+    font-size: 48px;
+    font-style: bold;
+}
+    .highlight {
+        color: #9BA4ED;
+    }
+.text1 {
+    margin-top: 4px;
+    margin-left: 81px;
+    font-size: 14px;
+    font-style: medium;
+    
+}
+.btn-click {
+  display: flex;           /* включаем flex, чтобы проще выравнивать */
+  justify-content: flex-start; /* прижать к левому краю */
+  padding-left: 81px;      /* отступ слева, как в макете Figma */
+  margin-top: 30px;        /* расстояние сверху от текста */
+}
+
+.btn-click .main-btn {
+  width: 88px;            /* ширина кнопки, можно менять */
+  height: 25px;            /* высота кнопки */      /* внутренние отступы */
+  background-color: transparent;
+  border: 2px solid #ffffff;
+  color: #c2c8ce;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: 0.3s;  
+}
+.btn-click .main-btn:hover {
+  background: linear-gradient(180deg, rgba(21,92,204,1), rgba(31,195,231,0.84));     /* фон становится цветным */
+  color: #ffffff;                      /* текст белый */  
+}
+.Ellipse_gradient_1 {
+  position: absolute;
+  top: -500px;
+  right: -500px;
+  z-index:-1;
+}
+.robo {
+  position: absolute;
+  top: 191px;
+  right: 93px; 
+}
+.ellipse {
+  position: absolute;
+  top: 231.92px;
+  right: 702.67px; 
+}
+.ellipse-2 {
+  position: absolute;
+  top: 154px;
+  right: 620px;
+}
+.ellipse-3 {
+  position: absolute;
+  top: 142px;
+  right: 104.41px;
+}
+.ellipse-4 {
+  position: absolute;
+  top: 542px;
+  right: 660.61px;
+}
+.features {
+    margin-top: 194px;
+    margin-left: auto;
+    margin-right: auto;   
+    display: flex;       
+    justify-content: center;
+    align-items: center;        /* центр по вертикали */
+    width: 1034px;
+    height: 227px;  
+    gap: 42px;          
+    background: rgba(62,60,60,0.3);
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+
+  }   
+  .feature-box {
+    width: 200px;
+    height: 200px;
+    background: rgba(62,60,60,0.4); 
+    border-radius: 20px;
+    display: flex;               /* включаем FLEX */
+    flex-direction: column;      /* располагаем элементы сверху вниз */
+    align-items: center;         /* центр по горизонтали */
+    justify-content: center;     /* центр по вертикали */
+    gap: 12px;                   /* расстояние между иконкой и текстом */
+    text-align: center;
+    transition: 0.3s;
+  }
+  .feature-box:hover {
+    background-color: rgba(63,81,232,1)
+  }
+  .ellipce_gradient_2 {
+    position: absolute;
+    pointer-events: none;
+    top: 141px;
+    left: -475px;
+  }
+  .ellipce_gradient_2 {
+    position: absolute;
+    top: 141px;
+    left: -475px;
+  }
+  .img_man {
+    position:absolute;
+    top: 1231px;
+    left: 118px;
+  }
+  .section-2 {
+    position: absolute;
+    top: 1438px;
+    right: 150px;
+  }
+  .section-2 h2 {
+    font-size: 48px;
+    font-style: bold;
+  }
+   .highlight_2 {
+        color: #9BA4ED;
+    }
+.section-2 .text2 {
+    margin-top: 4px;
+    font-size: 14px;
+    font-style: medium;
+    }
+.features_2 {
+    margin-left: auto;
+    margin-right: auto;   
+    display: flex;       
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;    
+    width: 888px;
+    height: 369px;           
+    background: rgba(62,60,60,0.3);
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+}
+
+.features_2 h3 {
+    margin: 0;
+    font-size: 48px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.text3 {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.features-btn {
+    margin-top: 30px;
+    width: 120px;
+    height: 35px;
+    border-radius: 6px;
+    border: 2px solid #ffffff;
+    background: transparent;
+    color: #c2c8ce;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.features-btn:hover {
+    background: linear-gradient(180deg, rgba(21,92,204,1), rgba(31,195,231,0.84));
+    color: #ffffff;
+}
